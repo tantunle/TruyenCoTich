@@ -1,1 +1,1 @@
-Giải nén toàn bộ, mở index.html hoặc tải cả index.html, art, audio lên GitHub Pages. Audio eSpeak tổng hợp, không phải giọng người thật. Tranh vector phong cảnh đơn giản, một số nhân vật dùng emoji. Các truyện kể lại ngắn, đã giảm tình tiết đáng sợ. Kho audio: bấm nút rồi chọn truyện để phát.
+V3.0 Premium — 56 truyện, 168 cảnh. Giải nén, mở index.html hoặc tải toàn bộ lên GitHub Pages. Offline cần HTTPS; nhấn Offline để lưu toàn bộ. Audio eSpeak, tranh SVG đơn giản. Chưa kiểm thử iOS. Nội dung kể lại ngắn.
