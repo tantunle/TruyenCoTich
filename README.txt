@@ -1,0 +1,1 @@
+Giải nén toàn bộ, mở index.html hoặc tải cả index.html, art, audio lên GitHub Pages. Audio eSpeak tổng hợp, không phải giọng người thật. Tranh vector phong cảnh đơn giản, một số nhân vật dùng emoji. Các truyện kể lại ngắn, đã giảm tình tiết đáng sợ. Kho audio: bấm nút rồi chọn truyện để phát.
