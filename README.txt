@@ -1,1 +1,0 @@
-V3.0 Premium — 56 truyện, 168 cảnh. Giải nén, mở index.html hoặc tải toàn bộ lên GitHub Pages. Offline cần HTTPS; nhấn Offline để lưu toàn bộ. Audio eSpeak, tranh SVG đơn giản. Chưa kiểm thử iOS. Nội dung kể lại ngắn.
